@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Turkey Interior</title>
+<meta charset="utf-8">
+<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+<style> @-ms-viewport { width: device-width; } </style>
+<link rel="stylesheet" href="vendor/reset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="multiple-scenes ">
+
+<div id="pano"></div>
+
+<div id="sceneList">
+  <ul class="scenes">
+    
+      <a href="javascript:void(0)" class="scene" data-id="0-pharmacy-entry">
+        <li class="text">Pharmacy Entry</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="1-pharmacy-front">
+        <li class="text">Pharmacy Front</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="2-pharmacy-center">
+        <li class="text">Pharmacy Center</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="3-pharmacy-billing-desk">
+        <li class="text">Pharmacy Billing Desk</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="4-pharmacy-back-corner">
+        <li class="text">Pharmacy Back Corner</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="5-pharmacy-back">
+        <li class="text">Pharmacy Back</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="6-pharmacy-back-corner">
+        <li class="text">Pharmacy Back Corner</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="7-pharmacy-side">
+        <li class="text">Pharmacy Side</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="8-gf-main-entry">
+        <li class="text">GF Main Entry</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="9-gf-reception">
+        <li class="text">GF Reception</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="10-gf-waiting-area">
+        <li class="text">GF Waiting Area</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="11-gf-sample-collection-room">
+        <li class="text">GF Sample Collection Room</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="12-gf-prp-room">
+        <li class="text">GF PRP Room</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="13-gf-consulation-room">
+        <li class="text">GF Consulation Room</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="14-gf-dental-room-1">
+        <li class="text">GF Dental Room 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="15-gf-dental-room-2">
+        <li class="text">GF Dental Room 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="16-ff-waiting-lounge">
+        <li class="text">FF Waiting Lounge</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="17-ff-call-center">
+        <li class="text">FF Call Center</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="18-ff-corridor-starting">
+        <li class="text">FF Corridor Starting</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="19-ff-corridor-ending">
+        <li class="text">FF Corridor Ending</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="20-ff-saloon">
+        <li class="text">FF Saloon</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="21-ff-consultation-room">
+        <li class="text">FF Consultation Room</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="22-ff-ht-room-3">
+        <li class="text">FF HT Room 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="23-ff-ht-room-1">
+        <li class="text">FF HT Room 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="24-ff-ht-room-2">
+        <li class="text">FF HT Room 2</li>
+      </a>
+    
+  </ul>
+</div>
+
+<div id="titleBar">
+  <h1 class="sceneName"></h1>
+</div>
+
+<a href="javascript:void(0)" id="autorotateToggle">
+  <img class="icon off" src="img/play.png">
+  <img class="icon on" src="img/pause.png">
+</a>
+
+<a href="javascript:void(0)" id="fullscreenToggle">
+  <img class="icon off" src="img/fullscreen.png">
+  <img class="icon on" src="img/windowed.png">
+</a>
+
+<a href="javascript:void(0)" id="sceneListToggle">
+  <img class="icon off" src="img/expand.png">
+  <img class="icon on" src="img/collapse.png">
+</a>
+
+<a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1">
+  <img class="icon" src="img/up.png">
+</a>
+<a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2">
+  <img class="icon" src="img/down.png">
+</a>
+<a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3">
+  <img class="icon" src="img/left.png">
+</a>
+<a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4">
+  <img class="icon" src="img/right.png">
+</a>
+<a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5">
+  <img class="icon" src="img/plus.png">
+</a>
+<a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6">
+  <img class="icon" src="img/minus.png">
+</a>
+
+<script src="vendor/screenfull.min.js" ></script>
+<script src="vendor/bowser.min.js" ></script>
+<script src="vendor/marzipano.js" ></script>
+
+<script src="data.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
